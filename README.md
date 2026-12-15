@@ -42,16 +42,11 @@ There is no real social networking or online messaging.
 - Version: 1.0.0
 - Connectivity: Completely Offline
 
-## 📸 Screenshots
+## 📸 App Screenshots
 
-### Home Feed
-![Shuffle Home Feed](home-feed.webp)
-
-### Reels
-![Shuffle Reels](reels.webp)
-
-### Messages
-![Shuffle Messages](messages.webp)
+| Home Feed | Reels | Messages |
+|:---:|:---:|:---:|
+| <img src="home-feed.webp" width="180"/> | <img src="reels.webp" width="180"/> | <img src="messages.webp" width="180"/> |
 
 ---
 
