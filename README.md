@@ -42,6 +42,17 @@ There is no real social networking or online messaging.
 - Version: 1.0.0
 - Connectivity: Completely Offline
 
+## 📸 Screenshots
+
+### Home Feed
+![Shuffle Home Feed](home-feed.webp)
+
+### Reels
+![Shuffle Reels](reels.webp)
+
+### Messages
+![Shuffle Messages](messages.webp)
+
 ---
 
 **Shuffle – Scroll without the social noise.**
