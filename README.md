@@ -1,37 +1,47 @@
-# Scrolling Gallery
+# Shuffle 🎨
 
-A lightweight Android gallery application designed to provide a smooth and convenient image-browsing experience.
+### Your Offline Social Feed.
 
-## Features
+Shuffle is an Instagram-inspired Android gallery application that recreates the experience of scrolling through a social media feed — completely offline!
 
-- Smooth scrolling gallery interface
-- Simple and user-friendly design
-- Browse images conveniently
-- Lightweight Android application
+Explore images, browse reels-style content and enjoy a familiar social media interface without needing an internet connection.
 
-## Download
+## ✨ Features
 
-Download the latest APK from the [Releases](../../releases) section.
+- 📱 Instagram-inspired interface
+- 🖼️ Immersive scrolling image gallery
+- 🎬 Reels-style browsing experience
+- ❤️ Simulated likes and comments
+- 👤 Fictional accounts and profiles
+- 🌙 Beautiful dark theme
+- 📴 Works completely offline
 
-## Installation
+## 🔒 Privacy
 
-1. Download the APK file.
-2. Open the downloaded APK on your Android device.
-3. Allow installation from this source if prompted.
-4. Install and launch the application.
+Shuffle is an offline gallery experience.
 
-## Platform
+All displayed accounts, comments, likes and social interactions are fictional and simulated.
 
-- Android
+There is no real social networking or online messaging.
 
-## Screenshots
+## 📥 Download
 
-Screenshots coming soon.
+[Download Shuffle v1.0.0](https://github.com/ankitxak0904-byte/scrolling-gallery/releases/tag/v1.0.0)
 
-## Developer
+## 📲 Installation
 
-Developed as an independent Android application project.
+1. Download the APK.
+2. Open it on your Android phone.
+3. Allow installation if prompted.
+4. Install and enjoy Shuffle!
 
-## Disclaimer
+## 📌 App Information
 
-This project is provided for informational and personal use. All application features and compatibility should be verified on the target device.
+- App Name: Shuffle
+- Platform: Android
+- Version: 1.0.0
+- Connectivity: Completely Offline
+
+---
+
+**Shuffle – Scroll without the social noise.**
